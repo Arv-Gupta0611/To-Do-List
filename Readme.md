@@ -1,0 +1,1 @@
+To-Do List: A lightweight task manager built to keep daily workflows organized. Users can add, edit, complete, and delete tasks in real time, making it simple to stay on top of personal goals and project deadlines.
